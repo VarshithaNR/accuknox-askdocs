@@ -1,0 +1,5 @@
+AskDocs Product Notes
+
+AskDocs indexes Markdown, text, and PDF files from a local folder. Answers include source citations with the file name and section or page number. When the documents do not contain an answer, AskDocs replies that it could not find that in the documents instead of guessing.
+
+The default embedding model is TF-IDF, so AskDocs runs fully offline with no API keys. A sentence-transformer embedding model or a local LLM through Ollama can be plugged in later without changing the CLI.
