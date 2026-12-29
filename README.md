@@ -1,5 +1,16 @@
 # AskDocs — Secure Local RAG CLI Chatbot
 
+## AccuKnox assignment index
+
+All problem-statement sections are in [`assignments/`](assignments/README.md):
+
+- **Python Assignment 1 – REST API and SQLite:** [`assignments/Python_Assignment_1/`](assignments/Python_Assignment_1/) — books API → SQLite → display
+- **Python Assignment 2 – Student scores and bar chart:** [`assignments/Python_Assignment_2/`](assignments/Python_Assignment_2/) — API/sample scores → average → PNG/SVG bar chart
+- **Python Assignment 3 – CSV and SQLite:** [`assignments/Python_Assignment_3/`](assignments/Python_Assignment_3/) — CSV users → SQLite
+- **AI/ML theory answers:** [`assignments/AI_ML_Theory.md`](assignments/AI_ML_Theory.md) — self-rating, LLM chatbot architecture, vector DB choice, complex-code links
+- **AskDocs explanation / why challenging:** [`assignments/AskDocs_Explanation.md`](assignments/AskDocs_Explanation.md)
+- **AskDocs project itself:** documented below (`src/askdocs/`, `sample_kb/`, `tests/`)
+
 AskDocs answers questions from a **local knowledge base** (Markdown, text, PDF)
 using retrieval-augmented generation (RAG). It runs fully offline, needs **no
 API keys**, and every answer is grounded in retrieved document chunks with
@@ -86,7 +97,9 @@ python3 -m unittest discover -s tests -v
 
 Tests cover ingestion (Markdown sections, text, PDF), chunking/retrieval
 ranking, grounded answers with citations, unknown-question handling,
-prompt-injection refusal, secret redaction, and index save/load.
+prompt-injection refusal, secret redaction, index save/load, and all
+three Python assignments (parsing, averages, chart generation,
+duplicate-row prevention, API-failure fallback).
 
 ## Limitations
 
